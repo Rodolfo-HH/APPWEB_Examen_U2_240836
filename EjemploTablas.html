@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo Tabla</title>
+</head>
+<body>
+    <h1>Tablas en HTML</h1> <!-- Esta etiqueta define el contenido de la celdadel encabezado de la tabla header -->
+    <table border="1">
+        <tr>
+            <th>Titulo 1</th>
+            <th>Titulo 2</th>
+            <th>Titulo 3</th>
+            <th>Titulo 4</th>
+        </tr> <!-- Esta etiqueta define el contenido de la fila - table row -->
+        <tr>
+            <td>fila 1, celda 1</td>
+            <td>fila 1, celda 2</td>
+            <td>fila 1, celda 3</td>
+            <td>fila 1, celda 4</td>
+        </tr>
+         <tr>
+            <td>fila 2, celda 1</td>
+            <td>fila 2, celda 2</td>
+            <td>fila 2, celda 3</td>
+            <td>fila 2, celda 4</td>
+        </tr>
+         <tr>
+            <td colspan="2">fila 3, celda 1</td>
+            <td>fila 3, celda 3</td>
+            <td>fila 3, celda 4</td>
+        </tr>
+         <tr>
+            <td>fila 4, celda 1</td>
+            <td colspan="3" align="right"><p>fila 4, celda 2 texto texto texto texto<br>
+                texto texto texto texto texto texto texto texto texto<br>
+                texto texto texto texto texto texto texto texto texto<br>
+                texto texto texto texto texto texto texto texto texto<br>
+                texto texto texto texto texto texto texto texto texto</p>
+            </td>
+        </tr>
+         <tr>
+            <td rowspan="3">fila 5, celda 1</td>
+            <td>fila 5, celda 2</td>
+            <td>fila 5, celda 3</td>
+            <td>fila 5, celda 4</td>
+        </tr>
+         <tr>
+            <td>fila 6, celda 2</td>
+            <td rowspan="2" colspan="2" align="justify">fila 6, celda 3 texto texto texto texto<br>
+            texto texto texto texto texto texto texto texto texto<br>
+            texto texto texto texto texto texto texto texto texto<br>
+            texto texto texto texto texto texto texto texto texto<br>
+            texto texto texto texto texto texto texto texto texto</p></td>
+        </tr>
+         <tr>
+            <td>fila 7, celda 2</td>
+        </tr>
+    </table>
+</body>
+</html>

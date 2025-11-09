@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de solicitudes de nuevas canciones</title>
+</head>
+<body>
+    <h1>Formulario de Solicitudes</h1>
+    <form>
+        <fieldset>
+            <legend>Datos de la Canción</legend>
+
+            <label for="nombreCancion">Nombre:</label>
+            <input type="text" id="nombreCancion" name="nombreCancion" size="50"
+                   placeholder="Por favor ingresa el título de la canción..."
+                   style="text-align: center;" required>
+            <br><br>
+
+            <label for="autoresCanciones">Autor(es):</label>
+            <input type="text" id="autoresCanciones" name="autoresCanciones" size="70"
+                   placeholder="Ingrese el autor o autores separados por coma (,)"
+                   style="text-align: center;" required>
+            <br><br>
+
+            <label for="nombreInterprete">Intérprete:</label>
+            <input type="text" id="nombreInterprete" name="nombreInterprete" size="70"
+                   placeholder="Cantante solista o grupo musical"
+                   style="text-align: center;" required>
+            <br><br>
+
+            <label for="generoMusical">Elige el(los) género(s) al que pertenece:</label>
+            <select id="generoMusical" name="generoMusical">
+                <option value="clasicos">Clásicos</option>
+                <option value="electronica">Electrónica</option>
+                <option value="hiphop">Hip Hop</option>
+                <option value="instrumental">Instrumental</option>
+                <option value="jazz">Jazz</option>
+                <option value="pop">Pop</option>
+                <optgroup label="Latina">
+                    <option value="bachata">Bachata</option>
+                    <option value="cumbia">Cumbia</option>
+                    <option value="reggae">Reggae</option>
+                    <option value="reggaeton">Reggaetón</option> 
+                    <option value="salsa">Salsa</option>
+                    <option value="trio">Trío</option>
+                </optgroup>
+                <optgroup label="Tradicional">
+                    <option value="corrido">Corrido</option>
+                    <option value="huapango">Huapango</option>
+                    <option value="mariachi">Mariachi</option>
+                    <option value="nortena">Norteña</option>
+                    <option value="ranchera">Ranchera</option>
+                </optgroup>
+                <optgroup label="Rock">
+                    <option value="alternativo">Alternativo</option>
+                    <option value="britpop">Britpop</option>
+                    <option value="grunge">Grunge</option>
+                    <option value="heavyMetal">Heavy Metal</option>
+                    <option value="indie">Indie</option>
+                    <option value="progresivo">Progresivo</option>
+                    <option value="punk">Punk</option>
+                </optgroup>
+            </select>
+            <br><br>
+
+            <h3>Letra de la Canción</h3>
+            <textarea id="letraCancion" name="letraCancion"
+            style="resize: none; text-align: center;" cols="100" rows="10"></textarea>
+            <br><br>
+
+            <input type="checkbox" id="contenidoSugestivo" name="contenidoSugestivo">
+            <label for="contenidoSugestivo">
+                La letra contiene contenido sugestivo 
+                (palabras altisonantes, frases sexistas o alusivas al consumo de estupefacientes)
+            </label>
+        </fieldset>
+    </form>
+    <br><br>
+        <fieldset>
+            <legend>Archivo Multimedia</legend>
+            <label for="imagenCancion">Seleccione una imagen representativa de la canción (.jpg, .png, .gif)</label>
+            <br>
+            <input id="imagenCancion" type="file" accept=".jpg, .png, .gif">
+            <br><br>
+            <label for="audioCancion">Seleccione el archivo de audio (.mp3, .wav, .nidi, .acc, .wna)</label>
+            <br>
+            <input id="audioCancion" type="file" accept=".mp3, .wav, .nidi, .acc, .wna">
+            <br><br>
+            <label for="videoCancion">Seleccione un archivo de video (.mp4, .mpg, .nov, .web, .avi, .wnv)</label>
+            <br>
+            <input id="videoCancion" type="file" accept=".mp4, .mpg, .nov, .web, .avi, .wnv">
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Estadisticas Musicales</legend>
+            <table width="100%" align="center">
+                <tr>
+                    <th>Plataforma</th>
+                    <th>Numero de Reproducciones</th>
+                    <th>Numero de Me Gusta</th>
+                </tr>
+                <tr>
+                    <td align="center"><img src="Imagenes/Icon/icons8-spotify-32.png" title="Spotify" height="32"></td>
+                <td align="center">
+                    <input type="checkbox">
+                    <input type="number" disabled>
+                </td>
+                <td align="center">
+                    <input type="checkbox">
+                    <input type="number">
+                </td>
+                </tr>
+                <tr>
+                    <td align="center"><img src="Imagenes/Icon/icons8-apple-music-32.png" title="Spotify" height="32"></td>
+                <td align="center">
+                    <input type="checkbox">
+                    <input type="number">
+                </td>
+                <td align="center">
+                    <input type="checkbox">
+                    <input type="number">
+                </td>
+                </tr>
+                <tr>
+                    <td align="center"><img src="Imagenes/Icon/icons8-youtube-32.png" title="Spotify" height="32"></td>
+                <td align="center">
+                    <input type="checkbox">
+                    <input type="number">
+                </td>
+                <td align="center">
+                    <input type="checkbox">
+                    <input type="number">
+                </td>
+                </tr>
+                <tr>
+                    <td align="center"><img src="Imagenes/Icon/icons8-musica-amazonas-32.png" title="Spotify" height="32"></td>
+                <td align="center">
+                    <input type="checkbox">
+                    <input type="number">
+                </td>
+                <td align="center">
+                    <input type="checkbox">
+                    <input type="number">
+                </td>
+                </tr>
+            </table>
+        </fieldset>
+    <button>Guardar</button>
+    <button>Cancelar</button>
+</body>
+</html>

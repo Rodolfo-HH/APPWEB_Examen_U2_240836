@@ -1,0 +1,56 @@
+/* ======== ESTILO FUTURISTA GLOBAL ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Orbitron", "Segoe UI", Roboto, sans-serif;
+  background: radial-gradient(circle at top left, #0a0f24, #000);
+  color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ======== ESTILO PARA IFRAME PRINCIPALES ======== */
+iframe {
+  border: 2px solid #00ffe0;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #00ffe0;
+  transition: all 0.4s ease;
+}
+
+/* Efecto de resplandor al pasar el mouse */
+iframe:hover {
+  box-shadow: 0 0 40px #00fff2, 0 0 60px #00b3ff;
+  transform: scale(1.02);
+}
+
+/* ======== DISTRIBUCIÓN ======== */
+body {
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ======== DETALLES VISUALES ======== */
+br {
+  display: none;
+}
+
+/* ======== SCROLL FUTURISTA ======== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0f24;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00ffe0, #0077ff);
+  border-radius: 5px;
+}

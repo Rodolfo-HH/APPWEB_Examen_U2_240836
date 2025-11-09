@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado de canciones por autor</title>
+    <link rel="icon" type="Imagenes/Icon/favicon-16x16.png" href="Imagenes/">
+</head>
+<body>
+    <h2>LISTADO DE CANCIONES POR AUTOR(ES)</h2>
+    <div class="alphabet-nav">
+        <a href="#A">A</a>
+        <a href="#B">B</a>
+        <a href="#C">C</a>
+        <a href="#D">D</a>
+        <a href="#E">E</a>
+        <a href="#F">F</a>
+        <a href="#G">G</a>
+        <a href="#H">H</a>
+        <a href="#I">I</a>
+        <a href="#J">J</a>
+        <a href="#K">K</a>
+        <a href="#L">L</a>
+        <a href="#M">M</a>
+        <a href="#N">N</a>
+        <a href="#O">O</a>
+        <a href="#P">P</a>
+        <a href="#Q">Q</a>
+        <a href="#R">R</a>
+        <a href="#S">S</a>
+        <a href="#T">T</a>
+        <a href="#U">U</a>
+        <a href="#V">V</a>
+        <a href="#W">W</a>
+        <a href="#X">X</a>
+        <a href="#Y">Y</a>
+        <a href="#Z">Z</a>
+    </div>
+
+    <style>
+        .alphabet-nav {
+            display: flex;
+            flex-wrap: wrap; /* Permite que los enlaces se acomoden en varias filas en pantallas pequeñas */
+            justify-content: center; /* Centra los enlaces */
+            gap: 8px; /* Espacio entre enlaces */
+            padding: 10px;
+            background-color: #f2f2f2; /* Fondo suave */
+            border-radius: 8px;
+            margin-bottom: 20px;
+
+             position: sticky; /* Hace que se quede pegado */
+             top: 0; /* Posición desde el top */
+             z-index: 1000; /* Para que esté por encima del contenido */
+        }
+
+        .alphabet-nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            padding: 6px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .alphabet-nav a:hover {
+            background-color: #333;
+            color: #fff;
+        }
+    </style>
+        <table width="100%" border="2">
+            <tr>
+                <th width="20%">Indice</th>
+                <th width="30%">Nombre del Autor</th>
+                <th width="50%">Canciones</th>
+            </tr>
+
+        <tr id="A">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">A</td>
+            <td>
+                <ul>
+                    <li>Ado <img src="Imagenes/Icon/JPN.png"></li>
+                    <li>Alan Walker <img src="Imagenes/Icon/NOR.png"></li>
+                    <li>Arctic Monkeys <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Adele <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Avicii <img src="Imagenes/Icon/SWE.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li><a href="Cancion05.html">Usseewa</a></li>
+                    <li><a href="Cancion09.html">Are You Lonely</a></li>
+                    <li><a href="Cancion04.html">Do I Wanna Know</a></li>
+                    <li>Hello</li>
+                    <li>Wake Me Up</li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- B -->
+        <tr id="B">
+            <td align="middle" style="font-size: xx-large;">B</td>
+            <td>
+                <ul>
+                    <li>Basshunter <img src="Imagenes/Icon/SWE.png"></li>
+                    <li>Billie Eilish <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Bruno Mars <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Beyoncé <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Blackpink <img src="Imagenes/Icon/KOR.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li><a href="Cancion07.html">Now You're Gone</a></li>
+                    <li>Bad Guy</li>
+                    <li>Uptown Funk</li>
+                    <li>Halo</li>
+                    <li>Kill This Love</li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- C -->
+        <tr id="C">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">C</td>
+            <td>
+                <ul>
+                    <li>Coldplay <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Camila Cabello <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Calvin Harris <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Charlie Puth <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Chainsmokers <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Viva La Vida</li>
+                    <li>Havana</li>
+                    <li>Summer</li>
+                    <li>Attention</li>
+                    <li>Closer</li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- D -->
+        <tr id="D">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">D</td>
+            <td>
+                <ul>
+                    <li>Daft Punk <img src="Imagenes/Icon/FRA.png"></li>
+                    <li>Dua Lipa <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Drake <img src="Imagenes/Icon/CAN.png"></li>
+                    <li>David Guetta <img src="Imagenes/Icon/FRA.png"></li>
+                    <li>Doja Cat <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li><a href="Cancion03.html">Instant Crush</a></li>
+                    <li>Levitating</li>
+                    <li>God’s Plan</li>
+                    <li><a href="Cancion06.html">Lovers on the Sun</a></li>
+                    <li>Paint the Town Red</li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- E -->
+        <tr id="E">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">E</td>
+            <td>
+                <ul>
+                    <li>Eminem <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Ed Sheeran <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Ellie Goulding <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Eros Ramazzotti <img src="Imagenes/Icon/ITA.png"></li>
+                    <li>Enrique Iglesias <img src="Imagenes/Icon/ESP.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Lose Yourself</li>
+                    <li>Shape of You</li>
+                    <li>Lights</li>
+                    <li>Otra Como Tú</li>
+                    <li>Hero</li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- F -->
+        <tr id="F">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">F</td>
+            <td>
+                <ul>
+                    <li>Farruko <img src="Imagenes/Icon/PR.png"></li>
+                    <li>Feid <img src="Imagenes/Icon/COL.png"></li>
+                    <li>Foo Fighters <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Foster The People <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Frank Sinatra <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Pepas</li>
+                    <li>Feliz Cumpleaños Ferxxo</li>
+                    <li>Everlong</li>
+                    <li>Pumped Up Kicks</li>
+                    <li>My Way</li>
+                </ul>
+            </td>
+        </tr>
+        <!-- G -->
+        <tr id="G">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">G</td>
+            <td>
+                <ul>
+                    <li>Green Day <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Gorillaz <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Glass Animals <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Guns N' Roses <img src="Imagenes/Icon/USA.png"></li>
+                    <li>George Ezra <img src="Imagenes/Icon/UK.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Boulevard of Broken Dreams</li>
+                    <li>Feel Good Inc.</li>
+                    <li>Heat Waves</li>
+                    <li>Sweet Child O' Mine</li>
+                    <li>Budapest</li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- H -->
+        <tr id="H">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">H</td>
+            <td>
+                <ul>
+                    <li>Halsey <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Harry Styles <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Hoobastank <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Hans Zimmer <img src="Imagenes/Icon/GER.png"></li>
+                    <li>Hailee Steinfeld <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Without Me</li>
+                    <li>As It Was</li>
+                    <li>The Reason</li>
+                    <li>Time</li>
+                    <li>Starving</li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- I -->
+        <tr id="I">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">I</td>
+            <td>
+                <ul>
+                    <li>Imagine Dragons <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Incubus <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Iggy Azalea <img src="Imagenes/Icon/AUS.png"></li>
+                    <li>Iron Maiden <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Idina Menzel <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Believer</li>
+                    <li>Drive</li>
+                    <li>Fancy</li>
+                    <li>The Trooper</li>
+                    <li>Let It Go</li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- J -->
+        <tr id="J">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">J</td>
+            <td>
+                <ul>
+                    <li>Justin Bieber <img src="Imagenes/Icon/CAN.png"></li>
+                    <li>Jason Derulo <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Jay-Z <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Jonas Brothers <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Juice WRLD <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Peaches</li>
+                    <li>Want To Want Me</li>
+                    <li>Empire State of Mind</li>
+                    <li>Sucker</li>
+                    <li>Lucid Dreams</li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- K -->
+        <tr id="K">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">K</td>
+            <td>
+                <ul>
+                    <li>Krewella <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Khalid <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Katy Perry <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Kanye West <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Ke$ha <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li><a href="Cancion01.html">New World</a></li>
+                    <li>Talk</li>
+                    <li>Roar</li>
+                    <li>Stronger</li>
+                    <li>TiK ToK</li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- L -->
+        <tr id="L">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">L</td>
+            <td>
+                <ul>
+                    <li>Linkin Park <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Lana Del Rey <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Lorde <img src="Imagenes/Icon/NZL.png"></li>
+                    <li>Lady Gaga <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Lewis Capaldi <img src="Imagenes/Icon/UK.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>In The End</li>
+                    <li>Summertime Sadness</li>
+                    <li>Royals</li>
+                    <li>Bad Romance</li>
+                    <li>Someone You Loved</li>
+                </ul>
+            </td>
+        </tr>
+        <tr id="M">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">M</td>
+            <td>
+                <ul>
+                    <li>Maroon 5 <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Madonna <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Marshmello <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Metallica <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Miley Cyrus <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Sugar</li>
+                    <li>Like a Prayer</li>
+                    <li>Happier</li>
+                    <li>Enter Sandman</li>
+                    <li>Flowers</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="N">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">N</td>
+            <td>
+                <ul>
+                    <li>Nirvana <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Nicki Minaj <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Ne-Yo <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Nickelback <img src="Imagenes/Icon/CAN.png"></li>
+                    <li>No Doubt <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Smells Like Teen Spirit</li>
+                    <li>Super Bass</li>
+                    <li>So Sick</li>
+                    <li>How You Remind Me</li>
+                    <li>Don’t Speak</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="O">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">O</td>
+            <td>
+                <ul>
+                    <li>OneRepublic <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Ozuna <img src="Imagenes/Icon/PR.png"></li>
+                    <li>Oasis <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Outkast <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Olivia Rodrigo <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Counting Stars</li>
+                    <li>Taki Taki</li>
+                    <li>Wonderwall</li>
+                    <li>Hey Ya!</li>
+                    <li>Drivers License</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="P">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">P</td>
+            <td>
+                <ul>
+                    <li>Post Malone <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Pink <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Pharrell Williams <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Paramore <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Pitbull <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Circles</li>
+                    <li>Just Give Me a Reason</li>
+                    <li>Happy</li>
+                    <li>Misery Business</li>
+                    <li>Give Me Everything</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="Q">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">Q</td>
+            <td>
+                <ul>
+                    <li>Queen <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Queens of the Stone Age <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Quavo <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Quincy Jones <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Q-Tip <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Bohemian Rhapsody</li>
+                    <li>No One Knows</li>
+                    <li>Workin Me</li>
+                    <li>Ai No Corrida</li>
+                    <li>Vivrant Thing</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="R">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">R</td>
+            <td>
+                <ul>
+                    <li>Rihanna <img src="Imagenes/Icon/BRB.png"></li>
+                    <li>Radiohead <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Rosalía <img src="Imagenes/Icon/ESP.png"></li>
+                    <li>Red Hot Chili Peppers <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Rauw Alejandro <img src="Imagenes/Icon/PR.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Diamonds</li>
+                    <li>Creep</li>
+                    <li>Despechá</li>
+                    <li>Californication</li>
+                    <li>Punto 40</li>
+                </ul>
+            </td>
+        </tr>
+            <tr id="S">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">S</td>
+            <td>
+                <ul>
+                    <li>Skrillex <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Shakira <img src="Imagenes/Icon/COL.png"></li>
+                    <li>Sam Smith <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Selena Gomez <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Steve Aoki <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li><a href="Cancion08.html">Red Lips</a></li>
+                    <li>Hips Don’t Lie</li>
+                    <li>Unholy</li>
+                    <li>Lose You To Love Me</li>
+                    <li>Just Hold On</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="T">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">T</td>
+            <td>
+                <ul>
+                    <li>Twenty One Pilots <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Taylor Swift <img src="Imagenes/Icon/USA.png"></li>
+                    <li>The Weeknd <img src="Imagenes/Icon/CAN.png"></li>
+                    <li>The Chainsmokers <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Travis Scott <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li><a href="Cancion02.html">The Line</a></li>
+                    <li>Blank Space</li>
+                    <li>Blinding Lights</li>
+                    <li>Paris</li>
+                    <li>Sicko Mode</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="U">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">U</td>
+            <td>
+                <ul>
+                    <li>Usher <img src="Imagenes/Icon/USA.png"></li>
+                    <li>U2 <img src="Imagenes/Icon/IRL.png"></li>
+                    <li>Ultravox <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Unknown Mortal Orchestra <img src="Imagenes/Icon/NZL.png"></li>
+                    <li>Urban Cone <img src="Imagenes/Icon/SWE.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Yeah!</li>
+                    <li>With or Without You</li>
+                    <li>Dancing With Tears in My Eyes</li>
+                    <li>Hunnybee</li>
+                    <li>City Lights</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="V">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">V</td>
+            <td>
+                <ul>
+                    <li>Van Halen <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Vance Joy <img src="Imagenes/Icon/AUS.png"></li>
+                    <li>Vicetone <img src="Imagenes/Icon/NED.png"></li>
+                    <li>Vampire Weekend <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Viktor & The Blood <img src="Imagenes/Icon/SWE.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Jump</li>
+                    <li>Riptide</li>
+                    <li>Something Strange</li>
+                    <li>A-Punk</li>
+                    <li>Take Me Home</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="W">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">W</td>
+            <td>
+                <ul>
+                    <li>Whitney Houston <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Will Smith <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Wiz Khalifa <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Walk The Moon <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Why Don’t We <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>I Will Always Love You</li>
+                    <li>Gettin’ Jiggy With It</li>
+                    <li>See You Again</li>
+                    <li>Shut Up and Dance</li>
+                    <li>8 Letters</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="X">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">X</td>
+            <td>
+                <ul>
+                    <li>XXXTentacion <img src="Imagenes/Icon/USA.png"></li>
+                    <li>X Ambassadors <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Xzibit <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Xenia Rubinos <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Xutos & Pontapés <img src="Imagenes/Icon/PRT.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li><a href="Cancion10.html">Moonlight</a></li>
+                    <li>Renegades</li>
+                    <li>X</li>
+                    <li>Mexican Chef</li>
+                    <li>Para Ti Maria</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="Y">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">Y</td>
+            <td>
+                <ul>
+                    <li>Yungblud <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Yeah Yeah Yeahs <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Yves Tumor <img src="Imagenes/Icon/USA.png"></li>
+                    <li>Yandel <img src="Imagenes/Icon/PR.png"></li>
+                    <li>Young Thug <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Parents</li>
+                    <li>Maps</li>
+                    <li>Gospel for a New Century</li>
+                    <li>Encantadora</li>
+                    <li>Hot</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr id="Z">
+            <td align="middle" style="font-size: xx-large; font-weight: bolder;">Z</td>
+            <td>
+                <ul>
+                    <li>Zedd <img src="Imagenes/Icon/GER.png"></li>
+                    <li>Zayn Malik <img src="Imagenes/Icon/UK.png"></li>
+                    <li>Zoé <img src="Imagenes/Icon/MEX.png"></li>
+                    <li>Zara Larsson <img src="Imagenes/Icon/SWE.png"></li>
+                    <li>ZZ Top <img src="Imagenes/Icon/USA.png"></li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Clarity</li>
+                    <li>Pillowtalk</li>
+                    <li>Labios Rotos</li>
+                    <li>Lush Life</li>
+                    <li>La Grange</li>
+                </ul>
+            </td>
+        </tr>
+        </table>
+</body>
+</html>

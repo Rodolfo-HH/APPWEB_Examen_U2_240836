@@ -1,0 +1,116 @@
+/* ======== MENÚ LATERAL FUTURISTA ======== */
+body.menu-futurista {
+  margin: 0;
+  font-family: "Orbitron", "Segoe UI", Roboto, sans-serif;
+  background: radial-gradient(circle at top left, #050816, #000);
+  color: #00ffe0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+/* ======== CONTENEDOR PRINCIPAL ======== */
+.menu-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 25px 10px;
+  background: linear-gradient(180deg, rgba(0, 20, 40, 0.9), rgba(0, 5, 20, 0.95));
+  border-right: 2px solid #00ffe0;
+  box-shadow: inset 0 0 25px #00ffe0;
+}
+
+/* ======== TÍTULO ======== */
+.menu-title {
+  font-size: 1.4em;
+  color: #00ffe0;
+  text-shadow: 0 0 15px #00ffff, 0 0 30px #00b3ff;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+  animation: glow 3s ease-in-out infinite alternate;
+  text-align: center;
+}
+
+/* ======== SEPARADOR ======== */
+hr {
+  width: 80%;
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #00ffe0, transparent);
+  margin-bottom: 25px;
+}
+
+/* ======== ENLACES ======== */
+.menu-links {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+}
+
+.menu-links a {
+  text-decoration: none;
+  color: #e0e0e0;
+  width: 85%;
+  text-align: center;
+  padding: 12px 0;
+  margin: 8px 0;
+  border: 1px solid #00ffe0;
+  border-radius: 10px;
+  background: rgba(0, 255, 224, 0.05);
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 0 10px rgba(0, 255, 224, 0.15);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ======== EFECTO NEÓN EN HOVER ======== */
+.menu-links a:hover {
+  background: linear-gradient(90deg, #00ffe0, #0077ff);
+  color: #000;
+  box-shadow: 0 0 25px #00fff2, 0 0 45px #00b3ff;
+  transform: scale(1.05);
+}
+
+/* ======== EFECTO DE BRILLO INTERNO AL PASAR ======== */
+.menu-links a::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: 0.6s;
+}
+
+.menu-links a:hover::before {
+  left: 100%;
+}
+
+/* ======== ANIMACIÓN DE BRILLO DEL TÍTULO ======== */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #00ffff, 0 0 25px #00b3ff, 0 0 40px #0077ff;
+  }
+  to {
+    text-shadow: 0 0 20px #00ffff, 0 0 40px #00b3ff, 0 0 60px #0077ff;
+  }
+}
+
+/* ======== SCROLLBAR PERSONALIZADO ======== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00ffe0, #0077ff);
+  border-radius: 4px;
+}
