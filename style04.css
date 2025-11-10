@@ -1,0 +1,143 @@
+/* ======== FUENTES PERSONALIZADAS ======== */
+@font-face {
+  font-family: titulos;
+  src: url("Fuentes/Zenzai Itacha.ttf");
+}
+
+@font-face {
+  font-family: ligas;
+  src: url("Fuentes/IceCaps.ttf");
+}
+
+@font-face {
+  font-family: letras_cancion;
+  src: url("Fuentes/Bloopoly.ttf");
+}
+
+@font-face {
+  font-family: texto_general;
+  src: url("Fuentes/Bing Bam Boum.ttf");
+}
+
+/* ======== ESTILO FUTURISTA PARA ARTISTAS ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: texto_general, "Orbitron", "Segoe UI", Roboto, sans-serif;
+  background: radial-gradient(circle at top left, #0a0f1e, #040611);
+  color: #e0e0e0;
+  padding: 2rem;
+}
+
+/* TÍTULO PRINCIPAL */
+h2 {
+  font-family: titulos, "Orbitron", sans-serif;
+  text-align: center;
+  color: #00d9ff;
+  text-shadow: 0 0 10px #00d9ff, 0 0 30px #007fff;
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+}
+
+/* TABLA GENERAL */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(15, 25, 40, 0.8);
+  border: 2px solid #00bcd4;
+  box-shadow: 0 0 25px rgba(0, 200, 255, 0.3);
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: letras_cancion, "Rajdhani", sans-serif;
+}
+
+/* ENCABEZADO */
+th {
+  background: linear-gradient(90deg, #00bcd4, #007bff);
+  color: #fff;
+  padding: 1rem;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #00eaff;
+  text-transform: uppercase;
+}
+
+/* CELDAS */
+td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(0, 188, 212, 0.3);
+  vertical-align: top;
+  transition: background 0.3s;
+  font-family: texto_general;
+}
+
+/* FILAS CON EFECTO */
+tr:hover td {
+  background: rgba(0, 255, 255, 0.1);
+  box-shadow: inset 0 0 10px rgba(0, 255, 255, 0.4);
+}
+
+/* SECCIÓN DE LETRAS (A, B, C...) */
+td[align="middle"] {
+  text-align: center;
+  font-size: 2rem;
+  color: #00eaff;
+  text-shadow: 0 0 8px #00bcd4;
+  font-weight: bold;
+  font-family: titulos;
+}
+
+/* LISTAS DE ARTISTAS Y CANCIONES */
+ul {
+  list-style: none;
+}
+
+ul li {
+  padding: 3px 0;
+  font-size: 1rem;
+  font-family: texto_general;
+}
+
+/* ENLACES */
+a {
+  color: #00eaff;
+  text-decoration: none;
+  transition: 0.3s;
+  font-family: ligas;
+}
+
+a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #00eaff;
+}
+
+/* SECCIÓN DE NAVEGACIÓN DE LETRAS */
+div a {
+  margin: 5px;
+  padding: 6px 10px;
+  color: #00eaff;
+  text-decoration: none;
+  border: 1px solid #00eaff;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-weight: bold;
+  display: inline-block;
+  font-family: ligas;
+}
+
+div a:hover {
+  background: #00eaff;
+  color: #0a0f1e;
+  box-shadow: 0 0 15px #00eaff;
+}
+
+/* ESPACIADO FINAL */
+div {
+  margin-top: 2rem;
+  text-align: center;
+}

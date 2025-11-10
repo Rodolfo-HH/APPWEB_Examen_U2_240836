@@ -6,7 +6,7 @@
 }
 
 body {
-  font-family: "Orbitron", "Segoe UI", Roboto, sans-serif;
+  font-family: "texto_general", sans-serif;
   background: radial-gradient(circle at top left, #0a0f24, #000);
   color: #e0e0e0;
   display: flex;

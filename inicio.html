@@ -1,13 +1,41 @@
 <!DOCTYPE html>
-<html>
-    <head>
-    <meta charset="UTF-8">
-    </head>
-    
-    <body>
-        <iframe name="menu" src="menu_lateral.html" width="250" height="920"></iframe>
-        <iframe name="contenido" src="Cancion01.html" width="1055" height="920"></iframe>
-        <br>
-        <br>
-    </body>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cancionero Futurista</title>
+  <link rel="stylesheet" href="style02.css">
+</head>
+<body>
+
+  <!-- ===== CHECKBOX CONTROLADOR ===== -->
+  <input type="checkbox" id="menu-toggle">
+
+  <!-- ===== BOTÓN HAMBURGUESA ===== -->
+  <label for="menu-toggle" class="hamburguesa">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+
+  <!-- ===== MENÚ LATERAL ===== -->
+  <aside class="menu-lateral">
+    <h3 class="menu-title">Cancionero 240836</h3>
+    <nav class="menu-links">
+      <a href="Cancion01.html" target="contenido">Explorar Canciones</a>
+      <a href="Artistas.html" target="contenido">Explorar Artistas</a>
+      <a href="Autores.html" target="contenido">Explorar Autores</a>
+      <a href="GenerosMusicales.html" target="contenido">Géneros Musicales</a>
+      <a href="Solicitudes.html" target="contenido">Enviar Solicitud</a>
+      <a href="Contactos.html" target="contenido">Contáctanos</a>
+      <a href="AcercaDeNosotros.html" target="contenido">Acerca de Nosotros</a>
+      <a href="">Salir del Cancionero</a>
+    </nav>
+  </aside>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main class="contenido-principal">
+    <iframe name="contenido" src="Cancion01.html"></iframe>
+  </main>
+
+</body>
 </html>

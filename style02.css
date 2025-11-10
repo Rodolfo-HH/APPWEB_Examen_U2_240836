@@ -1,116 +1,130 @@
-/* ======== MENÚ LATERAL FUTURISTA ======== */
-body.menu-futurista {
+/* ======= RESET GENERAL ======= */
+* {
   margin: 0;
-  font-family: "Orbitron", "Segoe UI", Roboto, sans-serif;
-  background: radial-gradient(circle at top left, #050816, #000);
-  color: #00ffe0;
-  height: 100vh;
-  overflow-y: auto;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/* ======== CONTENEDOR PRINCIPAL ======== */
-.menu-container {
+/* ======= FUENTES (OPCIONALES) ======= */
+@font-face {
+  font-family: "titulos";
+  src: url("Fuentes/Zenzai Itacha.ttf");
+}
+@font-face {
+  font-family: "texto_general";
+  src: url("Fuentes/Bing Bam Boum.ttf");
+}
+
+/* ======= CUERPO GENERAL ======= */
+body {
+  font-family: "texto_general", sans-serif;
+  background: radial-gradient(circle at top, #05080f, #00030a 90%);
+  color: #e0e0e0;
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* ======= BOTÓN HAMBURGUESA ======= */
+.hamburguesa {
+  position: fixed;
+  top: 20px;
+  left: 25px;
+  z-index: 1001;
+  width: 35px;
+  height: 28px;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.hamburguesa span {
+  display: block;
+  height: 4px;
+  background: #00ffff;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+/* ======= MENÚ LATERAL ======= */
+.menu-lateral {
+  position: fixed;
+  top: 0;
+  left: -270px;
+  width: 250px;
   height: 100%;
-  padding: 25px 10px;
-  background: linear-gradient(180deg, rgba(0, 20, 40, 0.9), rgba(0, 5, 20, 0.95));
-  border-right: 2px solid #00ffe0;
-  box-shadow: inset 0 0 25px #00ffe0;
+  background: linear-gradient(180deg, #0d1623, #0a1220);
+  border-right: 2px solid #00ffff66;
+  box-shadow: 5px 0 20px #00ffff22;
+  padding: 80px 20px;
+  transition: all 0.4s ease;
+  z-index: 1000;
 }
 
-/* ======== TÍTULO ======== */
+/* ======= TÍTULO DEL MENÚ ======= */
 .menu-title {
-  font-size: 1.4em;
-  color: #00ffe0;
-  text-shadow: 0 0 15px #00ffff, 0 0 30px #00b3ff;
-  margin-bottom: 15px;
-  letter-spacing: 2px;
-  animation: glow 3s ease-in-out infinite alternate;
+  font-family: "titulos", sans-serif;
+  color: #00ffff;
   text-align: center;
+  font-size: 1.3rem;
+  text-shadow: 0 0 8px #00ffff, 0 0 12px #0099ff;
+  margin-bottom: 30px;
 }
 
-/* ======== SEPARADOR ======== */
-hr {
-  width: 80%;
-  border: none;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, #00ffe0, transparent);
-  margin-bottom: 25px;
-}
-
-/* ======== ENLACES ======== */
+/* ======= ENLACES ======= */
 .menu-links {
   display: flex;
   flex-direction: column;
-  width: 100%;
-  align-items: center;
+  gap: 15px;
 }
 
 .menu-links a {
   text-decoration: none;
-  color: #e0e0e0;
-  width: 85%;
+  color: #cce7ff;
+  font-size: 1rem;
   text-align: center;
-  padding: 12px 0;
-  margin: 8px 0;
-  border: 1px solid #00ffe0;
+  border: 1px solid transparent;
   border-radius: 10px;
-  background: rgba(0, 255, 224, 0.05);
-  font-weight: bold;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  box-shadow: 0 0 10px rgba(0, 255, 224, 0.15);
+  padding: 10px 0;
   transition: all 0.3s ease;
-  position: relative;
-  overflow: hidden;
 }
 
-/* ======== EFECTO NEÓN EN HOVER ======== */
 .menu-links a:hover {
-  background: linear-gradient(90deg, #00ffe0, #0077ff);
-  color: #000;
-  box-shadow: 0 0 25px #00fff2, 0 0 45px #00b3ff;
+  background: rgba(0, 255, 255, 0.15);
+  border-color: #00ffff;
+  box-shadow: 0 0 10px #00ffffaa;
+  color: #fff;
   transform: scale(1.05);
 }
 
-/* ======== EFECTO DE BRILLO INTERNO AL PASAR ======== */
-.menu-links a::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -100%;
+/* ======= CONTENIDO PRINCIPAL ======= */
+.contenido-principal {
+  width: 100%;
+  height: 100vh;
+}
+
+.contenido-principal iframe {
+  border: none;
   width: 100%;
   height: 100%;
-  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.3), transparent);
-  transition: 0.6s;
+  background-color: #02050c;
 }
 
-.menu-links a:hover::before {
-  left: 100%;
+/* ======= EFECTOS CON CHECKBOX ======= */
+#menu-toggle {
+  display: none;
 }
 
-/* ======== ANIMACIÓN DE BRILLO DEL TÍTULO ======== */
-@keyframes glow {
-  from {
-    text-shadow: 0 0 10px #00ffff, 0 0 25px #00b3ff, 0 0 40px #0077ff;
-  }
-  to {
-    text-shadow: 0 0 20px #00ffff, 0 0 40px #00b3ff, 0 0 60px #0077ff;
-  }
+#menu-toggle:checked ~ .menu-lateral {
+  left: 0;
 }
 
-/* ======== SCROLLBAR PERSONALIZADO ======== */
-::-webkit-scrollbar {
-  width: 6px;
+#menu-toggle:checked ~ .hamburguesa span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
 }
-
-::-webkit-scrollbar-track {
-  background: #050816;
+#menu-toggle:checked ~ .hamburguesa span:nth-child(2) {
+  opacity: 0;
 }
-
-::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #00ffe0, #0077ff);
-  border-radius: 4px;
+#menu-toggle:checked ~ .hamburguesa span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
 }

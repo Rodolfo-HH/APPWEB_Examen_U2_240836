@@ -1,0 +1,208 @@
+/* ======= FUENTES PERSONALIZADAS ======= */
+@font-face {
+  font-family: titulos;
+  src: url("Fuentes/Zenzai Itacha.ttf");
+}
+
+@font-face {
+  font-family: ligas;
+  src: url("Fuentes/IceCaps.ttf");
+}
+
+@font-face {
+  font-family: letras_cancion;
+  src: url("Fuentes/Bloopoly.ttf");
+}
+
+@font-face {
+  font-family: texto_general;
+  src: url("Fuentes/Bing Bam Boum.ttf");
+}
+
+/* ======== ESTILO GLOBAL FUTURISTA ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(circle at top left, #030712, #000);
+  color: #cceeff;
+  font-family: texto_general, sans-serif;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* ======== HEADER ======== */
+header {
+  text-align: center;
+  border-bottom: 2px solid #00ffff;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+  width: 90%;
+}
+
+header h1 {
+  color: #00ffff;
+  text-shadow: 0 0 15px #00ffff;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-family: titulos, sans-serif;
+}
+
+header p {
+  color: #b0faff;
+  font-size: 1rem;
+  text-shadow: 0 0 5px #00ccff;
+  font-family: letras_cancion, sans-serif;
+}
+
+/* ======== NAV ======== */
+nav {
+  background: rgba(0, 25, 45, 0.6);
+  border: 2px solid #00e5ff;
+  border-radius: 10px;
+  padding: 1rem;
+  width: 80%;
+  margin-bottom: 2rem;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.25);
+  font-family: texto_general, sans-serif;
+}
+
+nav h3 {
+  text-align: center;
+  color: #00ffff;
+  margin-bottom: 0.8rem;
+  text-shadow: 0 0 8px #00ffff;
+  font-family: ligas, sans-serif;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: #b0faff;
+  text-decoration: none;
+  padding: 8px 15px;
+  border: 1px solid #00ffff;
+  border-radius: 8px;
+  transition: 0.3s;
+  font-family: texto_general, sans-serif;
+}
+
+nav a:hover {
+  background-color: #00ffff;
+  color: #001824;
+  box-shadow: 0 0 15px #00ffff;
+}
+
+/* ======== SECTION & ARTICLES ======== */
+section {
+  width: 85%;
+  background: rgba(0, 15, 25, 0.7);
+  border: 1px solid #00ffff;
+  border-radius: 15px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+  font-family: texto_general, sans-serif;
+}
+
+article {
+  margin-bottom: 2rem;
+}
+
+article h2 {
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+  margin-bottom: 0.6rem;
+  font-family: titulos, sans-serif;
+}
+
+article p, 
+article ul {
+  color: #d6faff;
+  margin-left: 1rem;
+  text-align: justify;
+  font-family: texto_general, sans-serif;
+}
+
+/* ======== LISTAS ======== */
+ul li {
+  margin-bottom: 0.3rem;
+}
+
+/* ======== ASIDE ======== */
+aside {
+  width: 80%;
+  background: rgba(0, 20, 40, 0.6);
+  border: 1px solid #00ffff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+aside h3 {
+  color: #00ffff;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 8px #00ffff;
+  font-family: ligas, sans-serif;
+}
+
+aside p {
+  margin-bottom: 0.6rem;
+  color: #cdefff;
+  font-family: texto_general, sans-serif;
+}
+
+/* ======== FOOTER ======== */
+footer {
+  width: 100%;
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid #00ffff;
+  color: #aef9ff;
+  font-size: 0.9rem;
+  background: rgba(0, 10, 20, 0.9);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+  font-family: letras_cancion, sans-serif;
+}
+
+/* ======== SCROLLBAR ======== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #00ffff;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #010d14;
+}
+
+/* ======== RESPONSIVO ======== */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  section, aside {
+    width: 95%;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+}
